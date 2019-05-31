@@ -1,3 +1,24 @@
+# Federal 2020 Regional Transportation Plan
+The Federal 2020 Regional Transportation project contains SQL objects, a Python project, and a formatted Excel template. The main output product is a formatted and populated Excel workbook containing all Performance Measures used in the Federal 2020 Regional Transportation Plan.
+
+
+## Python
+| File | Description | 
+| --- | --- |
+| `enviornment.yml` | conda environment used to run Federal 2020 RTP python files |
+| `main.py` | orchestrator file used to populate Performance Measures Excel Workbook |
+| `pm7ab_auto.py` | script to output Performance Measure 7ab for auto mode |
+| `pm7ab_transit.py` | script to output Performance Measure 7ab for transit mode |
+| `settings.py` | settings file used to run Federal 2020 RTP python files |
+
+
+## Resources
+| File | Description|
+| --- | --- |
+| `Scenario SDF Performance Measures_template.xlsx` | formatted Excel template to hold output from Performance Measures |
+
+
+## SQL Objects
 | Object | Name | Category | Description | 
 | --- | --- | --- | --- |
 | stored procedure - SQL | [fed_rtp_20].[sp_pm_3ab_pmt_bmt] | BMT & PMT | person and bicycle miles travelled |
