@@ -1,1 +1,1 @@
-Welcome to the ABM-Reporting wiki! Detailed project-level documentation within the ABM-Reporting repository is provided here, organized first by project and then by type.
+Welcome to the ABM-Reporting wiki! Detailed project-level documentation within the ABM-Reporting repository is provided here, organized by project.
