@@ -1,5 +1,12 @@
 # EMFAC
-The EMFAC project contains SQL objects used to create inputs to the EMFAC program from the EMFAC and Activity-Based Travel Model databases.
+The EMFAC project contains SQL objects and a Python project used to create the input Excel workbook to the EMFAC program from the EMFAC and Activity-Based Travel Model databases in SANDAG's MSSQL environment. The Python project takes command-line inputs of the EMFAC version, the ABM database scenario_id of interest, the EMFAC Season to use, and an indicator of whether the EMFAC run will be for SB375. The project outputs an Excel Workbook file to use as the input to the EMFAC program.
+
+
+## Python
+| File | Description | 
+| --- | --- |
+| `enviornment.yml` | conda environment used to run EMFAC python files |
+| `emfac_xlsx.py` | file used to create EMFAC program input Excel Workbook |
 
 
 ## SQL Objects
