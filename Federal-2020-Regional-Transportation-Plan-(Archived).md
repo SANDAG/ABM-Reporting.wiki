@@ -1,4 +1,4 @@
-# Federal 2020 Regional Transportation Plan - Removed following ABM 14.2.0 release
+# Federal 2020 Regional Transportation Plan (Removed following ABM 14.2.0 release)
 The Federal 2020 Regional Transportation project contains SQL objects, a Python project, and a formatted Excel template. The main output product is a formatted and populated Excel workbook containing all Performance Measures used in the Federal 2020 Regional Transportation Plan.
 
 
