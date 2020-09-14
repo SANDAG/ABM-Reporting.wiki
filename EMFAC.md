@@ -1,6 +1,11 @@
 # EMFAC
-The EMFAC project contains SQL objects and a Python project used to create the input Excel workbook to the EMFAC program from the EMFAC and Activity-Based Travel Model databases in SANDAG's MSSQL environment. The Python project takes command-line inputs of the EMFAC version, the ABM database scenario_id of interest, the EMFAC Season to use, and an indicator of whether the EMFAC run will be for SB375. The project outputs an Excel Workbook file to use as the input to the EMFAC program.
+The EMFAC project contains SQL objects and a Python project used to create the input Excel workbook to the EMFAC program from the EMFAC and Activity-Based Travel Model databases in SANDAGs MSSQL environment. The Python project takes command-line inputs of the EMFAC version, the ABM database scenario_id of interest, the EMFAC Season to use, and an indicator of whether the EMFAC run will be for SB375. The project outputs two Excel Workbook files to use as the input to the EMFAC program.
 
+To run the project
+* Pull the ABM-Reporting repository from GitHub into your local environment
+* Update the sql_con parameter (line 48) in the emfac_xlsx.py file located in the python\emfac folder to point at the correct SQL Server instance and database containing the EMFAC SQL objects created by the emfac.sql file in the sql\emfacfolder
+* Use the environment.yml file located in the python\emfac folder to create the emfac Python virtual environment and set as the project interpreter
+* Run python\emfac\emfac_xlsx.py inputting the EMFAC version _(2014, 2017)_, ABM database scenario id, EMFAC season _(Annual, Summer, Winter)_, SB375 indicator _(On, Off)_, and final output folder to write the EMFAC input files out to
 
 ## Python
 | File | Description | 
