@@ -1,4 +1,4 @@
-The Sensitivity Testing project contains SQL objects, a Python project, and a formatted Excel template. The main output product is one of two formatted and populated Excel workbooks, one for single scenario sensitivity testing and one of multiple scenario sensitivity testing. These workbooks contain all sensitivity measures of interest along with some basic graphs for visual interpretation.
+The Sensitivity Testing project contains SQL objects, a Python project, and a formatted Excel template. The main output product is one of two formatted and populated Excel workbooks, one for single scenario sensitivity testing and one for multiple scenario (up to 5 at once) sensitivity testing. These workbooks contain all sensitivity measures of interest along with some basic graphs for visual interpretation.
 
 To run the project
 * Pull the ABM-Reporting repository from GitHub into your local environment
