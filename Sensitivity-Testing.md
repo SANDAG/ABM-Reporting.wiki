@@ -4,7 +4,7 @@ To run the project
 * Pull the ABM-Reporting repository from GitHub into your local environment
 * Update the settings.py file located in the python\sensitivity folder to point at the correct SQL Server instance and database containing the sensitivity SQL objects created by the sensitivity.sql file in the sql\sensitivity folder
 * Use the environment.yml file located in the python\sensitivity folder to create the sensitivity Python virtual environment and set as the project interpreter
-* Run the python\sensitivity\main.py folder from the top-level ABM-Reporting working directory
+* Run python\sensitivity\main.py from the top-level ABM-Reporting working directory
 
 ## Python
 | File | Description | 
