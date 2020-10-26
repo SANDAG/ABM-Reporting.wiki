@@ -46,3 +46,5 @@ To run the project
 | `[rp_2021].[sp_m1_m5_populations]` | population at the MGRA level used in calculations for the 2021 Regional Plan Main Performance Measures M1 and M5 |
 | `[rp_2021].[sp_particulate_matter_ctemfac_2014]` | calculate person-level particulate matter 2.5 and 10 exposure using EMFAC 2014 |
 | `[rp_2021].[sp_particulate_matter_ctemfac_2017]` | calculate person-level particulate matter 2.5 and 10 exposure using EMFAC 2017 |
+| `[rp_2021].[sp_pm_m4]` | performance measure M-4, network VMT per capita and regionwide for a given ABM scenario |
+| `[rp_2021].[sp_pm_sm1]` | performance measure SM-1 mode share, percent of person-trips by mode with option to filter to work purpose trips (defined as outbound work tour where the mode is determined by the SANDAG tour journey mode hierarchy) and/or to trips made in the peak period (ABM 5 TOD AM Peak and PM Peak periods) for a given ABM scenario |
