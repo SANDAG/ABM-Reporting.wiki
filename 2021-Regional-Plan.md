@@ -24,16 +24,22 @@ To run the project
 
 
 ## SQL Tables and Views
-| Name | Category | Description | 
-| --- | --- | --- |
-
+| Name | Description | 
+| --- | --- |
+| `[rp_2021].[freight_distribution_hubs]` | Table of series 13 TAZs identified as freight distribution hubs |
+| `[rp_2021].[mobility_hubs]` | Table of series 13 MGRAs identified as mobility hubs |
+| `[rp_2021].[particulate_matter_grid]` | Table holding a representation of the San Diego region broken into a square polygon grid |
+| `[rp_2021].[results]` | Table holding results from 2021 regional plan measures |
 
 ## SQL Table Valued Functions
-| Name | Category | Description | 
-| --- | --- | --- |
-
+| Name | Description | 
+| --- | --- |
+| `[rp_2021].[fn_particulate_matter_ctemfac_2014]` | calculate link level particulate matter 2.5 and 10 emissions using emfac 2014 |
+| `[rp_2021].[fn_particulate_matter_ctemfac_2017]` | calculate link level particulate matter 2.5 and 10 emissions using emfac 2017 |
+| `[rp_2021].[fn_person_coc]` | ABM synthetic population with Community of Concern (CoC) designations |
+| `[rp_2021].[fn_transit_node_tiers]` | transit stop ([near_node]/[trcov_id]) for Tier 1, Tier 2, and Tier 3 transit stops |
 
 ## SQL Stored Procedures
-| Name | Category | Description | 
-| --- | --- | --- |
+| Name | Description | 
+| --- | --- |
 
