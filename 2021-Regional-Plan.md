@@ -48,3 +48,19 @@ To run the project
 | `[rp_2021].[sp_particulate_matter_ctemfac_2017]` | calculate person-level particulate matter 2.5 and 10 exposure using EMFAC 2017 |
 | `[rp_2021].[sp_pm_m4]` | performance measure M-4, network VMT per capita and regionwide for a given ABM scenario |
 | `[rp_2021].[sp_pm_sm1]` | performance measure SM-1 mode share, percent of person-trips by mode with option to filter to work purpose trips (defined as outbound work tour where the mode is determined by the SANDAG tour journey mode hierarchy) and/or to trips made in the peak period (ABM 5 TOD AM Peak and PM Peak periods) for a given ABM scenario |
+| `[rp_2021].[sp_pm_sm10]` | performance measure SM-10, percent of household income consumed by transportation costs |
+| `[rp_2021].[sp_pm_sm5]` | performance measure SM-5, daily transit boardings |
+| `[rp_2021].[sp_pm_sm6_activity]` | performance measure SM-6, time engaged in transportation-related physical activity per capita (minutes) |
+| `[rp_2021].[sp_pm_sm6_pct]` | performance measure SM-6, percent of population engaging in more than 20 minutes of daily transportation related physical activity |
+| `[rp_2021].[sp_pm_sm7]` | performance measure SM-7, average trip travel time for commercial vehicles and trucks to/from freight distribution hubs |
+| `[rp_2021].[sp_pm_sm9a]` | performance measure SM-9-a, truck travel time index (TTI) calculated as the summation of link-based travel time divided by free-flow time weighted by truck mode VMT |
+| `[rp_2021].[sp_pm_sm9b]` | performance measure SM-9-b, truck delay by facility type |
+| `[rp_2021].[sp_sb375_auto_ownership]` | SB375 average household auto ownership |
+| `[rp_2021].[sp_sb375_housing_structures]` | SB375 housing structure and household metrics |
+| `[rp_2021].[sp_sb375_jobs]` | SB375 total jobs in the San Diego region |
+| `[rp_2021].[sp_sb375_median_income]` | SB375 median household income for a given ABM scenario |
+| `[rp_2021].[sp_sb375_mode_measures]` | calculates a person trip based measure for ABM resident sub-models by ABM mode |
+| `[rp_2021].[sp_sb375_population]` | SB375 total population (including institutionalized group quarters and modeled population (not including institutionalized group quarters) |
+| `[rp_2021].[sp_sb375_seat_utilization]` | SB375 transit seat utilization for a given ABM scenario |
+| `[rp_2021].[sp_sb375_travel_time_purpose]` | SB375 travel time by trip purpose for a given ABM scenario |
+
