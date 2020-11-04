@@ -13,7 +13,7 @@ To run the project
 | --- | --- |
 | `environment.yml` | conda environment used to run rp_2021 python files |
 | `main.py` | orchestrator file used to populate the rp_2021 Excel Workbook |
-| `performanceMeasuresM1M5.py` | class for all information and utilities relating to calculations of GIS Performance Measures SM-2, SM-3, SM-4
+| `performanceMeasuresGIS.py` | class for all information and utilities relating to calculations of GIS Performance Measures SM-2, SM-3, SM-4
 | `performanceMeasuresM1M5.py` | class for all information and utilities relating to calculations of Main Performance Measures M1-(a-c) and M5-(a-c)
 | `settings.py` | settings file used to run rp_2021 python files |
 
