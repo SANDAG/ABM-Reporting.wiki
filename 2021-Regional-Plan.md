@@ -8,6 +8,8 @@ To run the project
 * Use the environment.yml file located in the python\rp_2021 folder to create the rp_2021 Python virtual environment and set as the project interpreter
 * Run python\rp_2021\main.py from the top-level ABM-Reporting working directory
 
+There is a similar Python project used to create Mobility Hub specific Access Performance Measures M1 and M5. It is run identically to the above process subbing in mainHubAccess.py for main.py using settingsMoHubAccess.py in place of settings.py. This is used to run Access Performance Measures M1 and M5 only considering origins within a specified Mobility Hub.
+
 ## Python
 | File | Description | 
 | --- | --- |
@@ -16,12 +18,15 @@ To run the project
 | `performanceMeasuresGIS.py` | class for all information and utilities relating to calculations of GIS Performance Measures SM-2, SM-3, SM-4
 | `performanceMeasuresM1M5.py` | class for all information and utilities relating to calculations of Main Performance Measures M1-(a-c) and M5-(a-c)
 | `settings.py` | settings file used to run rp_2021 python files |
+| `mainMoHubAccess.py` | orchestrator file used to populate Mobility Hub specific Access Measures Excel Workbook |
+| `settingsMoHubAccess.py` | settings file used to run the Mobility Hub specific orchestrator |
 
 
 ## Resources
 | File | Description|
 | --- | --- |
 | `Performance Measures_template.xlsx` | formatted Excel template to hold output from rp_2021 scenario comparisons |
+| `MoHubAccess_template.xlsx` | formatted Excel template to hold output from Mobility Hub specific Access Measures |
 
 
 ## SQL Tables and Views
