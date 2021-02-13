@@ -1,1 +1,0 @@
-<a href="#top">Go To Top</a>
