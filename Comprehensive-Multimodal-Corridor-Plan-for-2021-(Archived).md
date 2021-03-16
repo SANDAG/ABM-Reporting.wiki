@@ -1,6 +1,14 @@
 # Comprehensive Multimodal Corridor Plan for 2021 (Committed only to v14.1.1 release)
 The CMCP 2021 project contains SQL objects, a Python project, a formatted Excel template, and an input csv defining the formatting in the Excel template. The main output product is a formatted and populated Excel workbook for each CMCP corridor containing all Performance Measures used in the Comprehensive Multimodal Corridor Plan for 2021.
 
+To run the project
+* Pull the ABM-Reporting repository from GitHub into your local environment
+* Update the settings.py file located in the python\cmcp_2021 folder to point at the correct SQL Server instance and database containing the cmcp_2021 SQL objects created by the cmcp_2021.sql file in the sql\cmcp_2021 folder and the correct SQL Server instance and database containing the GIS Performance Measures table
+* Update the settings.py file located in the python\rp_2021 folder with the desired path of the formatted and populated Excel workbooks for each CMCP corridor (ex.  templateWritePath = "C:/Users/MyUserName/Desktop/")
+* Update the settings.py file located in the python\cmcp_2021 folder with the list of up to comparison scenarios IDs and their labels within the Regional Plan. See the settings.py file for examples and possible labels.
+* Use the environment.yml file located in the python\cmcp_2021 folder to create the cmcp_2021 Python virtual environment and set as the project interpreter
+* Run python\cmcp_2021\main.py from the top-level ABM-Reporting working directory
+
 
 ## Python
 | File | Description | 
