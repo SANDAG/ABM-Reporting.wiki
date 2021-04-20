@@ -10,6 +10,7 @@ The report project contains SQL-objects to output general Activity-Based Model r
 | stored procedure - SQL | [report].[sp_residentworker_worklocation_tourjourneymode_share] | mode share | San Diego resident person tour journey mode share of work purpose tour journeys |
 | stored procedure - SQL | [report].[sp_submodel_tripmode_share] | mode share | person trip and trip mode share for user-specified ABM sub-models |
 | stored procedure - SQL | [report].[sp_resident_vmt] | VMT | San Diego resident person trip/trip based measures as well as person miles traveled/vehicle miles traveled based measures by residents and/or resident workers assigned to their home or workplace location |
+| stored procedure - SQL | [report].[sp_vehicle_delay_per_capita] | vehicle delay| network vehicle delay (minutes) per capita |
 
 
 <a href="#top">Go To Top</a>
