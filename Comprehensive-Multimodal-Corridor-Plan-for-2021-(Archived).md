@@ -28,7 +28,7 @@ To run the project
 
 ## SQL Objects
 | Object | Name | Description | 
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | table - SQL | [cmcp_2021].[cmcp_corridors] | table to hold CMCP corridor metadata |
 | table - SQL | [cmcp_2021].[results] | table to hold results for 2021 CMCP measures |
 | function - SQL | [cmcp_2021].[fn_hf_transit_stops] | high-frequency transit stops by CMCP corridor |
