@@ -4,6 +4,7 @@
     <ul>
         <li><a href="2021-Regional-Plan">Regional Plan - 2021</a></li>
 	<li><a href="EMFAC">EMFAC</a></li>
+        <li><a href="Mode-Choice-Report">Mode Choice Report</a></li>
 	<li><a href="Report">General Reporting</li>
         <li><a href="Sensitivity-Testing">Sensitivity Testing</li>
     </ul>
