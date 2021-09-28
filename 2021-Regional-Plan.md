@@ -64,6 +64,7 @@ There is a similar Python project used to create Mobility Hub specific Access Pe
 | `[rp_2021].[sp_pm_sm9b]` | performance measure SM-9-b, truck delay by facility type |
 | `[rp_2021].[sp_resident_vmt]` | San Diego resident vehicle miles traveled (VMT) at a user-determined geographic resolution. VMT is assigned to either the resident's home or work location.  Optional filter to select workers only and their work purpose tour VMT. Available at any geographic resolution present in the ABM database. |
 | `[rp_2021].[sp_sb375_auto_ownership]` | SB375 average household auto ownership |
+| `[rp_2021].[sp_sb375_avg_headways_tier]` | SB375 average transit headways |
 | `[rp_2021].[sp_sb375_housing_structures]` | SB375 housing structure and household metrics |
 | `[rp_2021].[sp_sb375_jobs]` | SB375 total jobs in the San Diego region |
 | `[rp_2021].[sp_sb375_median_income]` | SB375 median household income for a given ABM scenario |
