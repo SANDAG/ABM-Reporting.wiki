@@ -41,8 +41,8 @@ There is a similar Python project used to create Mobility Hub specific Access Pe
 | Name | Description | 
 | --- | --- |
 | `[rp_2021].[fn_eir_shp_qry_layer]` | query layer to create shape file for EIR |
-| `[rp_2021].[fn_particulate_matter_ctemfac_2014]` | calculate link level particulate matter 2.5 and 10 emissions using emfac 2014 |
-| `[rp_2021].[fn_particulate_matter_ctemfac_2017]` | calculate link level particulate matter 2.5 and 10 emissions using emfac 2017 |
+| `[rp_2021].[fn_particulate_matter_ctemfac_2014]` | calculate link level particulate matter 2.5 and 10 emissions using CT EMFAC 2014 |
+| `[rp_2021].[fn_particulate_matter_ctemfac_2017]` | calculate link level particulate matter 2.5 and 10 emissions using CT EMFAC 2017 |
 | `[rp_2021].[fn_person_coc]` | ABM synthetic population with Community of Concern (CoC) designations |
 | `[rp_2021].[fn_transit_node_tiers]` | transit stop ([near_node]/[trcov_id]) for Tier 1, Tier 2, and Tier 3 transit stops |
 
